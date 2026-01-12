@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  font-size: 16px;
+}
+.container{
+  min-height: auto;
+  display: flex;
+  justify-content: center;
+}
+.centerbox{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-block: 120px;
+  padding: 2%;
+  background-color: rgb(91, 1, 91);
+  border-radius: 2rem;
+  overflow-x: auto;
+}
+.centerbox h1{
+  font-weight: bolder;
+  font-size: 3rem;
+  padding-block: 5%;
+  color: rgb(253, 215, 159);
+  cursor: pointer;
+}
+input, select{
+  font-size: 1.5rem;
+  margin: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: black;
+}
+input::placeholder{
+  color: rgb(38, 38, 38);
+}
+.add{
+  font-size: 1.5rem;
+  font-weight: 600;
+  background-color: rgb(0, 121, 8);
+  margin: 1.5rem;
+  border-radius: 5rem;
+  padding-inline: 1.5rem;
+  cursor: pointer;
+}
+.delete{
+  font-size: 1.5rem;
+  font-weight: 600;
+  background-color: red;
+  margin: 0 1.5rem;
+  border-radius: 5rem;
+  padding-inline: 1.5rem;
+  color: whitesmoke;
+  cursor: pointer;
+}
+.delete:hover{
+  background-color: darkred;
+}
+.add:hover{
+  background-color: rgb(2, 82, 10);
+  color: azure;
+}
+.msg{
+  font-weight: 650;
+  font-size: 2rem;
+  padding: 1.5%;
+  text-align: center;
+  width: 100%;
+  background-color: darkseagreen;
+  border-radius: 1rem;
+}
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0 auto;
+  background-color: darkseagreen;
+  border-radius: 1rem;
+}
+
+table {
+  min-width: 700px;  /* Forces scroll */
+  table-layout: fixed;
+  padding-block-end: 0.9rem;
+}
+
+.table-responsive td,
+.table-responsive th {
+  font-size: 1.2rem;
+  white-space: nowrap;
+  min-width: 150px;  /* Each column minimum width */
+}
+.table-responsive td{
+  padding-inline: 1.5rem;
+}
+.react-icon{
+  font-size: 150%;
+  display: flex;
+  padding: 10%;
+  justify-content: center;
+}
